@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Leaderboard</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="leader">
+<h1>Top Students Leaderboard</h1>
+
+<table>
+<tr><th>Student</th><th>Score</th></tr>
+
+{% for r in rows %}
+<tr><td>{{r[0]}}</td><td>{{r[1]}}</td></tr>
+{% endfor %}
+
+</table>
+
+</div>
+
+</body>
+</html>

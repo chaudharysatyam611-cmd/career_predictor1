@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Quiz</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+<h1>Answer the Questions</h1>
+
+<form method="post">
+
+{% for q in questions %}
+<div class="question">
+<p>{{loop.index}}. {{q}}</p>
+<input name="q{{loop.index0}}" placeholder="Your answer">
+</div>
+{% endfor %}
+
+<button class="submit">Submit Quiz</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
